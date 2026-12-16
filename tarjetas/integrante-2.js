@@ -1,7 +1,7 @@
 // archivo del integrante 2, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 2",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-2 y subilo con un PR.",
+  nombre: "Guzman Gonzalo",
+  rol: "Integrante 2 - Backend",
+  descripcion: "Entusiasta del desarrollo web y la programación, con experiencia en backend y bases de datos. Me apasiona crear soluciones eficientes y escalables.",
   avatar: "🚀"
 });
