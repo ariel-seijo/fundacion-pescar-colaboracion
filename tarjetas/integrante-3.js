@@ -1,7 +1,7 @@
 // archivo del integrante 3, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 3",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-3 y subilo con un PR.",
-  avatar: "🎨"
+  nombre: "Franco Papini",
+  rol: "desarrollador /Frontend, Tester",
+  descripcion: "me gusta un hacer el estilo de las cosas",
+  avatar: "🐻"
 });
