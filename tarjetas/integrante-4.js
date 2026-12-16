@@ -1,7 +1,7 @@
 // archivo del integrante 4, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 4",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-4 y subilo con un PR.",
-  avatar: "⚡"
+  nombre: "Ariel Gutierrez",
+  rol: "Desarrollador / desarrollo frontend",
+  descripcion: "con este proyecto anhelo aprender a desarrollar páginas web que luego pueda mostrar a comerciantes y brindarles la publicidad que necesitan para conseguir más clientes",
+  avatar: "😁"
 });
