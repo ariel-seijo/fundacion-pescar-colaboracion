@@ -122,6 +122,10 @@ body {
   border-top-color: #b73aed;
 }
 
+.integrante--pm2 h3 {
+  color: #b73aed;
+}
+
 .avatar {
   font-size: 28px;
   margin-bottom: 8px;
