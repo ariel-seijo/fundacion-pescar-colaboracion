@@ -1,8 +1,9 @@
 // archivo del pm, edita tus datos aca sin tocar el resto
 window.TARJETAS.push({
   nombre: "Ariel Seijo",
-  rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
-  avatar: "🧭",
-  esPM: true
+  rol: "PM / Desarrollador Full-Stack",
+  descripcion: "Busco ser un líder confiable para mi equipo y colaborar con cualquier área del desarrollo donde me necesiten.",
+  avatar: "🎮",
+  esPM: true,
+  clase: "integrante--pm2"
 });
