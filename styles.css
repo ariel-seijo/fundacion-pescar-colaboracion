@@ -119,6 +119,7 @@ body {
 }
 
 .integrante--pm2 {
+  background: var(--color-tarjeta);
   border-top-color: #b73aed;
 }
 
