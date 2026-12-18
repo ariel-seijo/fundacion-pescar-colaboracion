@@ -157,3 +157,29 @@ body {
   color: var(--color-texto-suave);
   font-size: 13px;
 }
+
+/* Personalización exclusiva de la tarjeta 4 */
+.integrante-ariel {
+  background: #071B3A;
+  border: 1px solid #39FF14;
+  border-top: 4px solid #39FF14;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.integrante-ariel h3 {
+  color: #39FF14;
+}
+
+.integrante-ariel .rol {
+  color: #39FF14;
+}
+
+.integrante-ariel p {
+  color: #ffffff;
+}
+
+/* Efecto mini zoom al pasar el mouse */
+.integrante-ariel:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.45);
+}
