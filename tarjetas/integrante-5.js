@@ -2,6 +2,6 @@
 window.TARJETAS.push({
   nombre: "Olmedo Elias",
   rol: "Rol Desarrollo / Desarrollador frontend",
-  descripcion: " Front",
+  descripcion: " Apasionado por la tecnología, enfocado en crear soluciones digitales funcionales y transformar ideas en experiencias web.",
   avatar: "⚽"
 });
