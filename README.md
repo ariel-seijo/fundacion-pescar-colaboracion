@@ -12,4 +12,5 @@ En este equipo sobran ganas de aprender, talento y facha.
 - `tarjetas/integrante-5.js` → **Olmedo Elias**
 
 ## Cómo ver la página
+
 Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).

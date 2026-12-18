@@ -1,10 +1,10 @@
 /* colores base de la pagina, cambien estos valores para darle estilo al grupo */
 :root {
-  --color-primario: #1f288c;   /* color principal del header */
-  --color-acento: #fd7202;     /* color de botones y bordes */
-  --color-fondo: #f4f5f7;      /* fondo de la pagina */
-  --color-tarjeta: #ffffff;    /* fondo de las tarjetas */
-  --color-texto: #1a1a1a;      /* texto principal */
+  --color-primario: #1f288c; /* color principal del header */
+  --color-acento: #fd7202; /* color de botones y bordes */
+  --color-fondo: #f4f5f7; /* fondo de la pagina */
+  --color-tarjeta: #ffffff; /* fondo de las tarjetas */
+  --color-texto: #1a1a1a; /* texto principal */
   --color-texto-suave: #4b5563;
 }
 
@@ -15,7 +15,12 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   background-color: var(--color-fondo);
   color: var(--color-texto);
   line-height: 1.5;
@@ -59,7 +64,9 @@ body {
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  transition: transform 0.15s ease, opacity 0.15s ease;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
 }
 
 .btn-primary:hover {
@@ -111,6 +118,10 @@ body {
   background: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
 }
 
+.integrante--pm2 {
+  border-top-color: #b73aed;
+}
+
 .avatar {
   font-size: 28px;
   margin-bottom: 8px;
@@ -120,6 +131,10 @@ body {
   font-size: 19px;
   color: var(--color-primario);
   margin-bottom: 4px;
+}
+
+.integrante--pm2 h3 {
+  color: #b73aed;
 }
 
 .rol {
