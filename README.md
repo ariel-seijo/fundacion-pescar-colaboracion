@@ -3,6 +3,7 @@
 Breve descripción del equipo y del proyecto integrador que están desarrollando.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
+
 - `tarjetas/pm.js` → **Nombre del PM**
 - `tarjetas/integrante-1.js` → **Nombre Integrante 1**
 - `tarjetas/integrante-2.js` → **Nombre Integrante 2**
@@ -11,4 +12,5 @@ Breve descripción del equipo y del proyecto integrador que están desarrollando
 - `tarjetas/integrante-5.js` → **Nombre Integrante 5**
 
 ## Cómo ver la página
+
 Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
