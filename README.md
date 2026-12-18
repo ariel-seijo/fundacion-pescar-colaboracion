@@ -10,6 +10,8 @@ En este equipo sobran ganas de aprender, talento y facha.
 - `tarjetas/integrante-3.js` → **Franco Papini**
 - `tarjetas/integrante-4.js` → **Ariel Gutierrez**
 - `tarjetas/integrante-5.js` → **Olmedo Elias**
+- `tarjetas/integrante-6.js` → **German Morales**
+- `tarjetas/integrante-7.js` → **Rocio Palacio**
 
 ## Cómo ver la página
 
